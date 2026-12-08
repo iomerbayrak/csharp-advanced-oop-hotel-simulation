@@ -1,0 +1,69 @@
+﻿using OOPTrain.HotelRoomsExamples_abstract;
+
+StandartRoom standartRoom = new StandartRoom();
+
+standartRoom.RoomNumber = 305;
+standartRoom.FloorNumber = 3;
+standartRoom.PricePerNight = 4000;
+standartRoom.Capacity = 2;
+
+standartRoom.HasMiniBar = true;
+standartRoom.HasTv=false;
+
+Console.WriteLine("==== Oda Bilgileri ===");
+
+standartRoom.ShowRoomInformation();
+standartRoom.ShowStandartRoomFeatures();
+
+Console.WriteLine("");
+
+Console.WriteLine("==== Rezervasyon ====");
+
+standartRoom.ReserveRoom();
+standartRoom.ShowRoomInformation();
+standartRoom.ProvideRoomService();
+
+Console.WriteLine("");
+
+Console.WriteLine("");
+Console.WriteLine("------------------- Deluxe------------------------");
+Console.WriteLine("");
+
+DeluxeRoom deluxeRoom = new DeluxeRoom();
+
+// Room sınıfından gelen özellikler
+deluxeRoom.RoomNumber = 405;
+deluxeRoom.FloorNumber = 4;
+deluxeRoom.PricePerNight = 8500;
+deluxeRoom.Capacity = 3;
+
+// DeluxeRoom sınıfına özgü özellikler
+deluxeRoom.HasBalcony = true;
+deluxeRoom.HasJacuzzi = true;
+deluxeRoom.HasSeaView = true;
+deluxeRoom.RoomSize = 55;
+
+Console.WriteLine("=== DELUXE ODA BiLGiLERi ===");
+
+deluxeRoom.ShowRoomInformation();
+deluxeRoom.ShowDeluxeFeatures();
+
+Console.WriteLine();
+
+Console.WriteLine("=== ODA HiZMETLERi ===");
+
+deluxeRoom.RequestRoomService();
+
+Console.WriteLine();
+
+Console.WriteLine("=== REZERVASYON işLEMi ===");
+
+deluxeRoom.ReserveRoom();
+
+Console.WriteLine();
+
+deluxeRoom.ShowRoomInformation();
+deluxeRoom.ProvideRoomService();
+
+
+Console.ReadLine();

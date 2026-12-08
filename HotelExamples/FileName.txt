@@ -1,0 +1,75 @@
+using CommerceFlow.HotelExamples;
+
+Chef chef = new Chef();
+
+chef.EmployeeId = 101;
+chef.FullName = "Mehmet Yulmaz";
+chef.Department = "Mutfak";
+chef.Position = "Executive Chef";
+chef.HireDate = new DateTime(2022, 5, 15);
+
+chef.Specialty = "italyan Mutfağı";
+chef.KitchenSection = "Sıcak Mutfak";
+chef.ExperienceYears = 12;
+chef.HasHygieneCertificate = true;
+
+chef.AssignStaffRoom("P-310");
+chef.ChangeShift("14:00 - 22:00");
+
+Console.WriteLine("===== AşÇI BÝLGÝLERÝ =====");
+
+chef.ShowChefInformation();
+
+Console.WriteLine();
+
+Console.WriteLine("===== GÖREV işLEMLERÝ =====");
+
+chef.PrepareMeal("Risotto");
+chef.PrepareMeal("Lazanya");
+
+Console.WriteLine();
+
+Console.WriteLine("===== MAAş işLEMLERÝ =====");
+
+chef.IncreaseSalary(5000);
+chef.AddBonus(2500);
+chef.ShowSalaryInformation();
+
+
+Console.WriteLine("-----------------------------------HouseKeeper------------------------------------------------------");
+
+HouseKeeper houseKeeper = new HouseKeeper();
+
+houseKeeper.EmployeeId = 102;
+houseKeeper.FullName = "Zeynep Demir";
+houseKeeper.Department = "Kat Hizmetleri";
+houseKeeper.Position = "HouseKeeper";
+houseKeeper.HireDate = new DateTime(2023, 4, 10);
+
+houseKeeper.AssignedFloor = 3;
+houseKeeper.DailyRoomTarget = 12;
+
+houseKeeper.AssignStaffRoom("P-214");
+houseKeeper.AssignShift("08:00 - 16:00");
+
+Console.WriteLine("===== PERSONEL BÝLGÝLERÝ =====");
+
+houseKeeper.ShowHouseKeeperInformation();
+
+Console.WriteLine();
+
+Console.WriteLine("===== TEMÝZLÝK ÝÞLEMLERÝ =====");
+
+houseKeeper.CleanRoom(301);
+houseKeeper.CleanRoom(302);
+houseKeeper.CleanRoom(305);
+
+Console.WriteLine();
+
+Console.WriteLine("===== GÜNLÜK GÖREV DURUMU =====");
+
+houseKeeper.ShowCleaningStatus();
+
+Console.ReadLine();
+
+Console.ReadLine();

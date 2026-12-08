@@ -1,0 +1,42 @@
+using CommerceFlow.HotelExamples;
+
+Chef chef = new Chef();
+chef.EmployeeId = 101;
+chef.FullName = "Ahmet Yılmaz";
+chef.Department = "Mutfak";
+chef.Position = "Executive Chef";
+chef.Specialty = "italyan Mutfağı";
+
+HouseKeeper houseKeeper = new HouseKeeper();
+houseKeeper.EmployeeId = 102;
+houseKeeper.FullName = "Zeynep Demir";
+houseKeeper.Department = "Kat Hizmetleri";
+houseKeeper.Position = "HouseKeeper";
+houseKeeper.AssignedFloor = 3;
+
+HotelEmployee employee = new HotelEmployee();
+employee.EmployeeId = 103;
+employee.FullName = "Mehmet Kaya";
+employee.Department = "Genel Hizmetler";
+employee.Position = "Personel";
+
+// Farklý nesneleri ayný listede tutuyoruz.
+List<HotelEmployee> employees = new List<HotelEmployee>();
+
+employees.Add(chef);
+employees.Add(houseKeeper);
+employees.Add(employee);
+
+Console.WriteLine("=== GRAND PALACE HOTEL ===");
+Console.WriteLine("=== SABAH VARDiYASI ===");
+
+foreach (var item in employees)
+{
+    Console.WriteLine("--------------------------");
+    Console.WriteLine($"Personel: {item.FullName}");
+
+    item.StartShift();
+    item.PerformDuty();
+}
+
+Console.ReadLine();

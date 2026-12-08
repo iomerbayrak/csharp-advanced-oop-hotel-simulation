@@ -1,0 +1,26 @@
+using CommerceFlow.InheritanceExamples;
+
+Car car = new Car();
+
+car.Brand = "TOGG";
+car.Model = "T10F";
+car.ProductionYear = 2026;
+car.PlateNumber = "61 TS 1453";
+car.DoorCount = 5;
+car.TrunkCapacity = 400;
+car.HasSunroof = true;
+
+car.ShowCarInformation();
+
+Console.WriteLine("--------------------------");
+
+car.Start();
+car.Accelerate(50);
+car.Accelerate(30);
+car.Brake(20);
+car.Stop();
+
+Console.WriteLine("--------------------------");
+
+car.OpenTrunk();
+car.ActivateAirConditioner();
